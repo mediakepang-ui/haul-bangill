@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reuni Akbar Ke IX</title>
+
+<style>
+:root {
+  --hijau: #0d6b58;
+  --hijau-gelap: #073f37;
+  --krem: #fff9e9;
+  --emas: #ffb45b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--krem);
+  color: #183b35;
+}
+
+/* HALAMAN PEMBUKA */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  color: white;
+  background: linear-gradient(
+    135deg,
+    var(--hijau-gelap),
+    var(--hijau)
+  );
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 65px;
+  color: #fff8df;
+  margin: 20px 0;
+}
+
+.hero p {
+  line-height: 1.8;
+}
+
+.hero .tanggal {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid white;
+  border-radius: 30px;
+  margin-top: 15px;
+}
+
+/* TOMBOL */
+.btn {
+  display: inline-block;
+  padding: 13px 24px;
+  margin: 10px 5px;
+  border-radius: 30px;
+  text-decoration: none;
+  background: var(--emas);
+  color: #333;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+/* BAGIAN UMUM */
+section {
+  padding: 65px 20px;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+
+.judul {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: var(--hijau-gelap);
+}
+
+.subjudul {
+  text-align: center;
+  color: var(--hijau);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* KARTU INFORMASI */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+.card h3 {
+  color: var(--hijau);
+}
+
+.card p {
+  line-height: 1.7;
+}
+
+/* COUNTDOWN */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.timebox {
+  background: var(--hijau-gelap);
+  color: white;
+  padding: 18px;
+  min-width: 85px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.timebox strong {
+  display: block;
+  font-size: 28px;
+  color: #d9ef9a;
+}
+
+/* LOKASI */
+.lokasi {
+  background: #edf3df;
+  text-align: center;
+  padding: 35px;
+  border-radius: 20px;
+}
+
+/* RSVP */
+.rsvp {
+  background: var(--hijau-gelap);
+  color: white;
+  text-align: center;
+}
+
+.rsvp .judul {
+  color: white;
+}
+
+form {
+  max-width: 500px;
+  margin: 25px auto;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+  background: #052f2a;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* RESPONSIVE HP */
+@media(max-width: 700px) {
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .judul {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PEMBUKA -->
+<header class="hero">
+  <div class="hero-content">
+    
+    <!-- LOGO: ganti file logo.png dengan logo asli Anda (taruh sejajar dengan index.html) -->
+    <div class="logo-wrap">
+      <img
+        src="logo forsila.png"
+        alt="Logo Forum Komunikasi Alumni Santri Salafiyah Bangil"
+        width="150" height="150"
+        onerror="this.style.display='none';document.getElementById('logoCadangan').style.display='block'">
+      <svg id="logoCadangan" style="display:none" viewBox="0 0 120 120" role="img" aria-label="Logo FKASSB">
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#ffb45b" stroke-width="3"/>
+        <circle cx="60" cy="60" r="48" fill="#fff8df"/>
+        <path d="M60 28 L84 52 H76 V80 H44 V52 H36 Z" fill="#0d6b58"/>
+        <rect x="55" y="62" width="10" height="18" rx="5" fill="#fff8df"/>
+        <text x="60" y="100" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#073f37">FKASSB</text>
+      </svg>
+    </div>
+
+    <p>FORUM KOMUNIKASI ALUMNI SANTRI SALAFIYAH BANGIL</p>
+
+    <h1>Reuni Akbar<br>Ke IX</h1>
+
+    <p>
+      Satu ikatan, banyak kenangan.
+      Mari kembali bersua, menyambung silaturahmi
+      dan mengenang masa-masa indah.
+    </p>
+
+    <div class="tanggal">
+      Sabtu, 9 Januari 2027
+    </div>
+
+    <br><br>
+
+    <a href="#detail" class="btn">
+      Buka Undangan
+    </a>
+
+  </div>
+</header>
+
+<!-- DETAIL ACARA -->
+<section id="detail">
+
+  <div class="container">
+
+    <p class="subjudul">SAMBUNG SILATURAHMI</p>
+
+    <h2 class="judul">Pulang untuk Bertemu</h2>
+
+    <p style="text-align:center;line-height:1.8">
+      Dengan penuh rasa syukur, kami mengundang
+      seluruh keluarga besar Forum Komunikasi Alumni
+      Santri Salafiyah Bangil untuk hadir dalam
+      Reuni Akbar Ke IX.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>📅 Tanggal</h3>
+        <p>
+          Sabtu<br>
+          <b>9 Januari 2027</b>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>⏰ Waktu</h3>
+        <p>
+          <b>08.00 WIB</b><br>
+          Sampai selesai
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>📍 Lokasi</h3>
+        <p>
+          Jl. Raya Martajasah<br>
+          Bangkalan
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- COUNTDOWN -->
+<section style="background:#f4efdf">
+
+  <div class="container">
+
+    <p class="subjudul">HITUNG MUNDUR</p>
+
+    <h2 class="judul">Menuju Hari Reuni</h2>
+
+    <div class="countdown">
+
+      <div class="timebox">
+        <strong id="hari">0</strong>
+        Hari
+      </div>
+
+      <div class="timebox">
+        <strong id="jam">0</strong>
+        Jam
+      </div>
+
+      <div class="timebox">
+        <strong id="menit">0</strong>
+        Menit
+      </div>
+
+      <div class="timebox">
+        <strong id="detik">0</strong>
+        Detik
+      </div>
+
+    </div>
+
+    <p id="pesan" style="text-align:center">
+      Sampai bertemu di hari penuh cerita!
+    </p>
+
+  </div>
+
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi">
+
+  <div class="container">
+
+    <p class="subjudul">TEMUKAN LOKASI</p>
+
+    <h2 class="judul">Lokasi Reuni</h2>
+
+    <div class="lokasi">
+
+      <h3>Jl. Raya Martajasah, Bangkalan</h3>
+
+      <p>
+        Kami tunggu kehadiran seluruh alumni.
+      </p>
+
+      <a
+        class="btn"
+        href="https://www.google.com/maps/search/?api=1&query=Jl.+Raya+Martajasah+Bangkalan"
+        target="_blank">
+        Buka Google Maps
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RSVP -->
+<section class="rsvp">
+
+  <div class="container">
+
+    <p class="subjudul">KONFIRMASI KEHADIRAN</p>
+
+    <h2 class="judul">Sampai Bertemu!</h2>
+
+    <p>
+      Silakan isi konfirmasi kehadiran
+      untuk reuni akbar.
+    </p>
+
+    <form id="formRsvp">
+
+      <input
+        type="text"
+        id="nama"
+        placeholder="Nama lengkap"
+        required>
+
+      <select id="status" required>
+        <option value="">Pilih kehadiran</option>
+        <option value="Insyaallah hadir">
+          Insyaallah hadir
+        </option>
+        <option value="Belum bisa hadir">
+          Belum bisa hadir
+        </option>
+      </select>
+
+      <button class="btn" type="submit">
+        Kirim Konfirmasi
+      </button>
+
+    </form>
+
+    <p id="hasil"></p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <h3>Reuni Akbar Ke IX</h3>
+
+  <p>
+    Forum Komunikasi Alumni Santri Salafiyah Bangil
+  </p>
+
+  <p>
+    Merajut kenangan, menguatkan persaudaraan.
+  </p>
+
+</footer>
+
+<script>
+
+// COUNTDOWN ACARA
+const tanggalAcara = new Date(
+  "2027-01-09T08:00:00+07:00"
+).getTime();
+
+function hitungMundur() {
+
+  const sekarang = new Date().getTime();
+
+  const selisih = tanggalAcara - sekarang;
+
+  if (selisih <= 0) {
+    document.getElementById("pesan").innerText =
+      "Hari reuni telah tiba. Sampai bertemu!";
+
+    ["hari", "jam", "menit", "detik"].forEach(id => {
+      document.getElementById(id).innerText = "0";
+    });
+
+    return;
+  }
+
+  const hari = Math.floor(
+    selisih / (1000 * 60 * 60 * 24)
+  );
+
+  const jam = Math.floor(
+    (selisih / (1000 * 60 * 60)) % 24
+  );
+
+  const menit = Math.floor(
+    (selisih / (1000 * 60)) % 60
+  );
+
+  const detik = Math.floor(
+    (selisih / 1000) % 60
+  );
+
+  document.getElementById("hari").innerText = hari;
+  document.getElementById("jam").innerText = jam;
+  document.getElementById("menit").innerText = menit;
+  document.getElementById("detik").innerText = detik;
+
+}
+
+hitungMundur();
+
+setInterval(hitungMundur, 1000);
+
+
+// FORM KONFIRMASI
+document.getElementById("formRsvp")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const nama = document.getElementById("nama").value;
+  const status = document.getElementById("status").value;
+
+  const pesan =
+    "Assalamu'alaikum, saya " + nama +
+    ". Konfirmasi Reuni Akbar Ke IX: " + status + ".";
+
+  document.getElementById("hasil").innerText = pesan;
+
+});
+
+</script>
+
+</body>
+</html>
+
